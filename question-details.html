@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./logo/bird_logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.11.1/dist/full.min.css" rel="stylesheet" type="text/css" />
+
+    <link rel="stylesheet" href="style.css">
+    <title>Question Details</title>
+</head>
+<body class="bg-[#f7f7f7] font-roboto">
+    <nav class="flex md:justify-around justify-between px-4 items-center w-full md:h-18 h-14 bg-white">
+        <a href="./questions.html" class="">
+            <img src="./logo/bird_logo_4.png" alt="" class="w-12">
+        </a>
+           
+        <label class="input flex items-center gap-2 bg-[#e4e4e4] rounded-lg">
+            <input type="text" class="grow w-28 md:w-80" placeholder="Search" />
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" class="w-4 h-4 opacity-70"><path fill-rule="evenodd" d="M9.965 11.026a5 5 0 1 1 1.06-1.06l2.755 2.754a.75.75 0 1 1-1.06 1.06l-2.755-2.754ZM10.5 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Z" clip-rule="evenodd" /></svg>
+        </label>
+        <div class="flex gap-2">     
+            <div class="flex gap-3 items-center justify-center font-medium text-sm">
+                <a href="./login.html" class="border py-2 px-4 hover:bg-slate-200 rounded-md hidden md:block">Login</a>
+                <button id="openModalButton" onclick="my_modal_1.showModal()" class="border py-2 px-4 hover:bg-slate-200 rounded-md">Signup</button>
+            </div>
+        </div> 
+    </nav> <!--end of navbar-->
+
+
+
+    <div class="grid grid-cols-4 md:flex-row justify-center flex-grow flex-shrink flex-basis-0 gap-4 lg:max-w-screen-lg max-w-screen-sm mx-auto overflow-hidden mt-6 pb-12">
+        <div class="col-span-3 flex flex-col gap-3 my-6 mx-2">
+            <!-- card -->
+            <div class="rounded-lg bg-white py-8 px-8 border hover:cursor-pointer ">
+                <div class="flex gap-2">
+                    <div class="avatar placeholder">
+                        <div class="bg-neutral text-neutral-content rounded-full w-10 h-10">
+                        <span class="text-xs">AI</span>
+                        </div>
+                    </div>
+
+                    <div class="leading-5">
+                        <p class="font-semibold">Ahson Iqbal</p>
+                        <p class="text-gray-400 text-xs">3 Months ago</p>
+                    </div>
+                </div>
+
+                <div class="mt-4 mb-8">
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Alias, soluta necessitatibus recusandae fugiat accusantium adipisci numquam voluptates cum officiis possimus! Expedita, mollitia nam itaque cumque odio blanditiis sequi autem deleniti.
+                </div>
+
+                <div class="w-full ">
+                    <div class="grid gap-2">
+
+                        <div class="relative h-12 flex-none" id="questionCardId">
+                            <label for="one" class="hover: cursor-pointer">
+
+                            <div class="absolute rounded-md w-full h-full bg-slate-200"></div>
+                            <div class="absolute top-0 left-0 w-[20%] h-full rounded-md bg-[#f8d481b9]"></div>
+                            <div class="absolute top-1/4 left-4 flex gap-2 items-center">
+                
+                                <input type="radio" name="poll" class="radio radio-sm bg-white" id="one">
+                                <span>Top Left Add some text to an image in the top left corner</span>
+                            
+                            </div>
+                            <div class="absolute top-1/4 right-4">45%</div>
+                        </label>
+
+                        </div>
+                        
+                        
+                        <div class="relative h-12 flex-none">
+                            <label for="two" class="hover: cursor-pointer">
+
+                            <div class="absolute rounded-md w-full h-full bg-slate-200"></div>
+                            <div class="absolute top-0 left-0 w-[20%] h-full rounded-md bg-[#f8d481b9]"></div>
+                            <div class="absolute top-1/4 left-4 flex gap-2 items-center">
+                            
+                                <input type="radio" name="poll" class="radio radio-sm bg-white" id="two" >
+                                <span >Top Left Add some text to an image in the top left corner</span>
+                            
+                            </div>
+                            <div class="absolute top-1/4 right-4">45%</div>
+                        </label>
+
+                        </div>
+                        
+                
+                      </div> 
+                </div>
+               
+                <div class="my-8 " id="answerTextFieldId"> 
+                    <!-- <div class="border-b my-6"></div>  -->
+                    <form action="">
+                       <div class="mb-4">
+                            <label for="name" class="inline-block text-gray-700 font-semibold mb-1">Answer <span class="text-xs text-neutral-400 font-normal">(about why did you select that choice?)</span></label>
+                            <!-- <input type="text" id="name" class="border border-black rounded-sm w-full py-3 px-2 bg-gray-100 leading-tight" placeholder="Your Answer"> -->
+                            
+                            <label class="input input-bordered flex items-center gap-2 bg-[#f8f7f5]">
+                                <input type="text" class="grow" placeholder="Your Answer" />
+                                <button class="btn btn-ghost"> 
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8"  viewBox="0 0 24 24"><path d="m20.447 11.105-16-8A1 1 0 0 0 3.152 4.53L7.82 12l-4.668 7.47a1 1 0 0 0 1.3 1.425l16-8a1 1 0 0 0 0-1.79zM6.731 17.517 9.554 13H12a1 1 0 0 0 0-2H9.554L6.731 6.483 17.764 12z" style="fill:#1c1b1e"/></svg>
+                                </button>
+                            </label>
+                        
+                        </div>          
+                      
+                    </form>
+                </div>
+        
+
+                <!--Answers-->
+                <div class="grid gap-3">
+                    <div class="border-b"></div> 
+                   
+                    <div class="grid gap-4 my-6">
+                        <div class="flex gap-3">
+                            <div class="avatar placeholder">
+                                <div class="bg-neutral text-neutral-content rounded-full w-10 h-10">
+                                <span class="text-xs">AI</span>
+                                </div>
+                            </div>
+        
+                            <div>
+                                <div class="bg-[#f8f7f5] text-gray-700 rounded-2xl border border-gray-200 py-2 px-4">
+                                    <p class="text-black font-semibold mb-2">Angelo Rosso <span class="text-gray-400 text-sm font-normal"> • Feb 27</span></p>
+                                    <div class="">This seems very helpful for beginners as well as anyone hoping</div>
+                                </div>
+                                <!-- Like Btn bar-->
+                                <div class="flex items-center gap-2 text-neutral-400 ">
+                                    <button class="btn btn-ghost btn-circle btn-sm hover:text-black"> 
+                                        <svg class="w-4 h-4" viewBox="0 0 40 40" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M26.9055 11.8961C26.556 13.1461 25.7354 14.3961 23.9218 15.6461C25.8717 15.6461 27.5805 15.694 29.056 15.8504C35.2388 16.5061 37.3242 19.069 35.8826 28.0117C34.4416 36.9501 31.6465 36.6491 23.6798 35.7909C23.169 35.736 22.636 35.6785 22.0816 35.6212C16.2949 35.0229 12.8809 34.6701 12.8809 27.0605C12.8809 23.9341 13.0355 21.3914 13.5875 19.451C13.7704 18.8081 13.9969 18.2314 14.2761 17.7214C14.8187 16.7293 15.56 15.9898 16.5648 15.5077L15.0156 12.0565C13.637 12.7179 12.5815 13.6482 11.7781 14.7401C11.3435 13.9111 10.6862 13.1154 9.68718 12.5579C8.42191 11.852 7.09278 11.8414 6.44045 11.8414C5.78813 11.8414 4.45919 11.852 3.19391 12.5579C1.67213 13.407 0.943619 14.8087 0.586634 16.0391C0.322391 16.9973 0.149787 18.3707 0.0798618 19.8088C0.0160093 21.1848 0.000184509 22.9614 4.95853e-07 25.1581C0.000184509 27.3546 0.0160093 29.1314 0.0798618 30.5074C0.149787 31.9455 0.322391 33.319 0.586634 34.277C0.943619 35.5075 1.67213 36.9092 3.19391 37.7582C4.45919 38.4642 5.78813 38.4748 6.44045 38.4748C7.09278 38.4748 8.42191 38.4642 9.68718 37.7582C10.6282 37.2331 11.266 36.4965 11.7001 35.72C12.1403 36.2321 12.6491 36.6976 13.2346 37.1112C15.6113 38.7906 18.7829 39.1108 21.2526 39.36C21.4097 39.3758 21.5643 39.3914 21.7154 39.4072C22.2364 39.4608 22.7443 39.5154 23.2388 39.5685L23.241 39.5689C24.8946 39.7464 26.3984 39.9079 27.7393 39.972C29.476 40.0525 31.3903 39.9971 33.17 39.2946C37.327 37.6538 38.7346 33.4643 39.5128 28.6372C40.4013 23.1254 40.3888 17.9632 36.7463 14.7723C35.0453 13.2822 32.9457 12.6112 30.9064 12.2659C30.7959 12.2475 30.6839 12.23 30.5705 12.2131C30.7427 11.3676 30.8185 10.5656 30.8222 9.93898C30.8222 5.5011 28.3122 2.83537 26.0923 1.15926C25.0983 0.408728 23.7839 -0.136514 22.2882 0.0301222C20.7933 0.196657 19.6599 1.01457 18.9263 1.90927C17.5602 3.57542 17.2098 5.84917 17.5385 7.75375C17.6943 8.65645 17.7173 9.2913 17.5283 9.83643C17.3924 10.2285 16.9607 11.1232 15.0156 12.0565L16.5648 15.5077C21.8841 12.9556 21.5209 9.16722 21.1615 7.0854C20.8023 5.00358 22.1263 2.8761 23.9218 4.23182C25.7173 5.58752 27.142 7.25905 27.142 9.93898C27.142 10.5914 27.0879 11.2438 26.9055 11.8961ZM3.68026 25.1581C3.68026 33.8773 3.91028 34.6701 6.44045 34.6701C8.97063 34.6701 9.20065 33.8773 9.20065 25.1581C9.20065 16.4388 8.97063 15.6461 6.44045 15.6461C3.91028 15.6461 3.68026 16.4388 3.68026 25.1581Z"></path></svg>
+                                    </button>
+                                    <p class="text-sm font-semibold hover:text-black">27</p>
+                                </div>
+                            </div>
+                           
+                            
+                           
+                       
+                        </div>
+                        <div class="flex gap-3">
+                            <div class="avatar placeholder">
+                                <div class="bg-neutral text-neutral-content rounded-full w-10 h-10">
+                                <span class="text-xs">AI</span>
+                                </div>
+                            </div>
+        
+                            <div class="bg-[#f8f7f5] text-gray-700 rounded-2xl border border-gray-200 py-2 px-4">
+                                <p class="text-black font-semibold mb-2">Angelo Rosso <span class="text-gray-400 text-sm font-normal"> • Feb 27</span></p>
+                                <div class="">This seems very helpful for beginners </div>
+                              </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <div class="avatar placeholder">
+                                <div class="bg-neutral text-neutral-content rounded-full w-10 h-10">
+                                <span class="text-xs">AI</span>
+                                </div>
+                            </div>
+        
+                            <div class="bg-[#f8f7f5] text-gray-700 rounded-2xl border border-gray-200 py-2 px-4">
+                                <p class="text-black font-semibold mb-2">Angelo Rosso <span class="text-gray-400 text-sm font-normal"> • Feb 27</span></p>
+                                <div class="">This seems very helpful for beginners as well as anyone hoping to make progress toward any goals! I'm excited to participate in this with the community!</div>
+                              </div>
+                        </div>
+                   </div>
+
+
+                </div>
+
+            </div><!--end of card-->
+            
+        </div> 
+
+        <div class="col-span-1 flex flex-col gap-4 my-5 mx-2"> <!--side widget-->
+            <div class="rounded-lg bg-white py-4 px-4 border">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Top Left Add some text to an image in the top left corner
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+           </div> 
+        </div>
+ 
+    </div>
+
+</body>
+</html>

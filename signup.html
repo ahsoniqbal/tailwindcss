@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.11.1/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./logo/bird_logo_2.png" type="image/x-icon">
+</head>
+<body>
+    
+
+    <div class="flex flex-col items-center justify-center gap-8 h-screen w-screen bg-[#f7f7f7]" >
+        <div class="">
+            <img src="./logo/bird_logo_4.png" alt="image" class="bject-cover w-22 h-20">
+        </div>
+        <div class="bg-white rounded-xl lg:w-1/4 md:w-1/4 shadow-2xl px-10 pt-12 pb-8 mx-2">
+            <p class="text-2xl text-gray-600 font-semibold">Sign Up</p>
+            <div class="border-b my-4"></div>
+
+            <div>
+                <form action="#">
+                    <div class="mb-4">
+                        <label for="name" class="inline-block text-gray-700 font-semibold mb-1">Full Name</label>
+                        <input type="text" id="name" class="border border-black rounded-sm w-full py-2 px-2  leading-tight" placeholder="Full Name">
+                    </div> 
+                    <div class="mb-4">
+                        <label for="email" class="inline-block text-gray-700 font-semibold mb-1">Email</label>
+                        <input type="email" id="email" class="border border-black rounded-sm w-full py-2 px-2 text-gray-700 leading-tight" placeholder="Email">
+                    </div>
+                    <div class="mb-4">
+                        <label for="password" class="inline-block text-gray-700 font-semibold mb-1">Password</label>
+                        <input type="password"  id="password" class="border border-black rounded-sm  w-full py-2 px-2 text-gray-700 leading-tight focus:shadow-outline" placeholder="Password" autocomplete>
+                    </div>
+                    <!-- <button id="signUpBtn" class="mt-2 mb-6 py-2 w-full rounded-sm bg-[#f8d481] hover:bg-[#ffd787] font-semibold" disabled>SIGN UP</button> -->
+                    <button class="font-semibold rounded-sm mt-2 mb-6 text-lg btn btn-block  bg-[#f8d481] hover:bg-[#ffd787] ">SIGN UP</button>
+
+                    <p class="font-thin text-sm mb-4 text-gray-500 text-center">By signing up, you accept our terms & privacy policy.</p>
+                    
+                    
+                    <div class="w-full text-center mt-4 flex flex-col justify-items-center">
+                        <p>
+                            Already have an account? 
+                            <a href="login.html" class="font-semibold text-sm underline">Sign In</a>
+                        </p>
+                        
+                    </div>
+                </form>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $(document).ready(function(){
+        disableBtn();
+
+
+        $("#name").on('keyup', function(){
+            console.log('aaaaaaaaaaaaaaa', $('#name').val().length )
+            if($('#name').val().length > 0){
+                enableBtn()
+            }
+            else{
+                disableBtn();
+            }
+        }); 
+
+    });
+
+    function disableBtn(){
+
+            $("#signUpBtn").prop('disabled', true);
+            $("#signUpBtn").removeClass('bg-[#f8d481] hover:bg-[#ffd787] text-black');
+            $("#signUpBtn").addClass('text-gray-400 bg-slate-100');                  
+    }
+    function enableBtn(){
+            $("#signUpBtn").prop('disabled', false);
+            $("#signUpBtn").addClass('text-black bg-[#f8d481] hover:bg-[#ffd787] ');
+            $("#signUpBtn").removeClass('text-gray-400 bg-slate-100');                  
+    }
+</script>
+</html>
